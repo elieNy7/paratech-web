@@ -9,7 +9,7 @@ window.PARATECH_CONFIG = {
   contact: {
     // Numéro WhatsApp au format international, chiffres seulement
     whatsapp: "243812436993",
-    email: "paratechsarl@gmail.com",
+    email: "contact@paratechsarl.com",
     phoneDisplay: "+243 812 436 993",
     address: "265 Av. Kabambare, Q. La Voix du Peuple, Lingwala — Kinshasa, RDC",
     facebook: "",
