@@ -98,6 +98,10 @@ window.PARATECH_I18N = {
     "cta.title": "Free. For real.",
     "cta.sub": "No limited trial, no key to buy, no watermark. This site is funded by advertising: that is what keeps our software free.",
 
+    "news.eyebrow": "Newsletter",
+    "news.title": "Get PARATECH news",
+    "news.sub": "Tips, news and offers to stream your services, ceremonies and events live. No spam, unsubscribe in one click.",
+
     "about.eyebrow": "About",
     "about.title": "PARATECH, Paradoxe Technologie",
     "about.lead": "A Congolese company based in Kinshasa, on a mission to give every media outlet, organiser and community in Africa a professional, reliable and free control room, even without stable Internet or power.",
