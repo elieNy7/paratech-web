@@ -68,7 +68,7 @@ main { overflow-x: clip; }
 .btn-ghost:hover, .btn-ghost-light:hover { border-color: var(--navy-700); background: var(--sky-50); }
 .btn-ink { background: var(--ink); color: #fff; }
 .btn-ink:hover { background: var(--navy-700); }
-.btn-line { border-color: currentColor; color: inherit; }
+.btn-line { background: transparent; border-color: currentColor; color: inherit; }
 .btn-line:hover { background: rgba(127, 127, 127, .16); }
 .btn.disabled { opacity: .6; pointer-events: none; }
 .btn svg { width: 18px; height: 18px; }
@@ -317,6 +317,10 @@ html[lang="fr"] .lang-switch [data-lang="fr"], html[lang="en"] .lang-switch [dat
 @media (max-width: 900px) { .cta-band { grid-template-columns: 1fr; padding: 32px 22px; } }
 .fade-in { animation: fadeIn .25s ease; }
 @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+/* Formulaire Brevo : assez haut pour montrer le bouton sans défiler. */
+.newsletter-frame { height: 540px; }
+@media (max-width: 560px) { .newsletter-frame { height: 600px; } }
 
 /* =========================================================
    PAGES PRODUIT
