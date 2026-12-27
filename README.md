@@ -1,8 +1,8 @@
 # Site PARATECH
 
 Site vitrine statique (HTML/CSS/JS, sans installation) qui présente tous les produits PARATECH :
-Project-On et Pgraphics (gratuits, Windows), la formation MAESTRO (en préparation), Kintok
-(kintok.net et Android) et Meditation (Android), plus les services de l'entreprise.
+Project-On et Pgraphics (gratuits, Windows), la formation MAESTRO (gratuite, en préparation) et
+Kintok (kintok.net et Android), plus les services de l'entreprise.
 Français par défaut, anglais avec le bouton FR/EN.
 La publicité (Google AdSense) est prévue mais éteinte : ne pas écrire qu'elle finance le site
 tant qu'aucune annonce ne s'affiche.
@@ -11,7 +11,7 @@ tant qu'aucune annonce ne s'affiche.
 
 | Page | Contenu |
 |---|---|
-| `index.html` | Accueil : le mur d'écrans des cinq produits, les deux logiciels, MAESTRO (avec le premier exercice à essayer), Kintok, Meditation, services, newsletter, contact |
+| `index.html` | Accueil : le mur d'écrans des quatre produits, les deux logiciels, MAESTRO (avec le premier exercice à essayer), Kintok, services, newsletter, contact |
 | `project-on.html` | Project-On : fonctions, captures, fiche technique, FAQ |
 | `pgraphics.html` | Pgraphics (version native 1.9.0) : fonctions, Régie, console audio, Édition, fiche technique, FAQ |
 | `confidentialite.html` | Politique de confidentialité (AdSense, et Pgraphics avec le compte Google : section `#pgraphics-google`) |
@@ -86,7 +86,7 @@ Chaque `git push` met le site à jour en une ou deux minutes.
 ## Quand MAESTRO ouvrira
 
 Dans `index.html`, section `#maestro` et écran `#ecran-maestro` : retirer « En préparation »,
-remplacer le bouton WhatsApp par le lien de la formation et ajouter le prix.
+et remplacer le bouton WhatsApp par le lien de la formation. Elle est gratuite.
 
 ## Police
 

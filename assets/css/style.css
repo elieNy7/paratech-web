@@ -27,7 +27,6 @@
   --bg: #FFFFFF;
   --bg-soft: #F1F5FA;
   --kintok: #FFD03A;
-  --meditation: #17383A;
   --radius: 10px;
   --shadow: 0 1px 2px rgba(0, 33, 63, .08), 0 6px 18px rgba(0, 33, 63, .06);
   --shadow-lg: 0 18px 44px rgba(0, 20, 44, .28);
@@ -148,11 +147,11 @@ html[lang="fr"] .lang-switch [data-lang="fr"], html[lang="en"] .lang-switch [dat
   .mur { display: block; margin: 0 -16px; border-radius: 0; }
   .ecran-image { border-radius: 0; aspect-ratio: 16 / 10; }
   .ecran-maestro { padding-top: 44px; }
-  .mur-sources { grid-template-columns: repeat(5, minmax(0, 1fr)); grid-auto-rows: auto; gap: 2px; padding: 0; }
+  .mur-sources { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: auto; gap: 2px; padding: 0; }
   .source { flex-direction: column; justify-content: flex-start; gap: 7px; text-align: center; padding: 11px 1px 8px; border-left: 0; border-bottom: 5px solid transparent; }
   .source[aria-selected="true"] { border-bottom-color: var(--antenne); }
   .source img { width: 36px; height: 36px; border-radius: 9px; }
-  .source b { font-size: .8rem; font-weight: 600; }
+  .source b { font-size: .88rem; font-weight: 600; }
   .source small { display: none; }
   .ecran-bas { padding: 20px 16px 24px; min-height: 236px; align-content: flex-start; }
   .ecran-bas .actions { width: 100%; }
@@ -242,10 +241,10 @@ html[lang="fr"] .lang-switch [data-lang="fr"], html[lang="en"] .lang-switch [dat
 }
 @media (max-width: 560px) { .modules { columns: 1; } }
 
-/* ---------- Accueil : Kintok et Meditation ---------- */
+/* ---------- Accueil : Kintok ---------- */
 .kintok { background: var(--kintok); color: #2B2609; }
-.kintok h2, .meditation h2 { display: flex; align-items: center; gap: 16px; }
-.kintok h2 img, .meditation h2 img { width: 56px; height: 56px; border-radius: 13px; flex: none; }
+.kintok h2 { display: flex; align-items: center; gap: 16px; }
+.kintok h2 img { width: 56px; height: 56px; border-radius: 13px; flex: none; }
 .kintok-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 36px 56px; align-items: center; }
 .kintok .points li::marker { color: #0B7A43; }
 .rayons { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
@@ -253,22 +252,10 @@ html[lang="fr"] .lang-switch [data-lang="fr"], html[lang="en"] .lang-switch [dat
 .rayons a:hover span { text-decoration: underline; text-underline-offset: .2em; }
 .rayons img { width: 100%; aspect-ratio: 1; object-fit: cover; }
 .rayons span { display: block; padding: 9px 10px 12px; }
-.meditation { background: var(--meditation); color: #C9DAD8; padding-bottom: 0; }
-.meditation h2 { color: #fff; }
-.meditation-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 36px 56px; align-items: end; }
-.meditation-texte { padding-bottom: 96px; }
-.meditation .points li::marker { color: #E3B34F; }
-.meditation small { display: block; margin-top: 22px; font-size: .95rem; }
-.telephones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; align-items: end; height: 440px; overflow: hidden; }
-.telephones img { border-radius: 18px 18px 0 0; border: 4px solid #0C2223; border-bottom: 0; align-self: start; }
-.telephones img:nth-child(odd) { margin-top: 56px; }
 @media (max-width: 860px) {
-  .kintok-grille, .meditation-grille { grid-template-columns: 1fr; }
-  .meditation-texte { padding-bottom: 0; }
-  .telephones { height: auto; aspect-ratio: 10 / 9; gap: 8px; }
-  .telephones img:nth-child(odd) { margin-top: 30px; }
+  .kintok-grille { grid-template-columns: 1fr; }
 }
-@media (max-width: 560px) { .rayons { gap: 8px; } .rayons span { font-size: .76rem; padding: 7px 2px 9px; text-align: center; } .kintok h2 img, .meditation h2 img { width: 48px; height: 48px; } }
+@media (max-width: 560px) { .rayons { gap: 8px; } .rayons span { font-size: .76rem; padding: 7px 2px 9px; text-align: center; } .kintok h2 img { width: 48px; height: 48px; } }
 
 /* ---------- Accueil : services ---------- */
 .services { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--line); }
