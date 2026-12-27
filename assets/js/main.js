@@ -29,7 +29,7 @@
     document.title = (lang === "en" && document.documentElement.dataset.titleEn) || originalTitle;
     if (metaDescription) metaDescription.content = (lang === "en" && document.documentElement.dataset.descriptionEn) || originalDescription;
     fillDynamic();
-    splitWords();
+    document.dispatchEvent(new CustomEvent("paratech:langue", { detail: lang }));
     try { localStorage.setItem("paratech-lang", lang); } catch (e) { /* stockage indisponible */ }
   }
 
@@ -56,8 +56,12 @@
         el.textContent = t("soonDownload");
       }
     });
+    $$("[data-dl-info]").forEach(function (el) {
+      var info = (C.versions || {})[el.dataset.dlInfo];
+      if (info) el.textContent = t("dlInfo").replace("{v}", info.version).replace("{mo}", info.mo);
+    });
     $$("[data-notify]").forEach(function (el) {
-      el.href = waLink(t("msgNotify")); el.target = "_blank"; el.rel = "noopener";
+      el.href = waLink(t(el.dataset.notify === "maestro" ? "msgMaestro" : "msgNotify")); el.target = "_blank"; el.rel = "noopener";
     });
     $$("[data-quote]").forEach(function (el) {
       el.href = waLink(t("msgQuote")); el.target = "_blank"; el.rel = "noopener";
@@ -117,92 +121,13 @@
     $$(".nav a").forEach(function (a) { a.addEventListener("click", function () { nav.classList.remove("open"); toggle.setAttribute("aria-expanded", "false"); }); });
   }
 
-  /* ---------- Animations ---------- */
-  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  function splitWords() {
-    $$(".split").forEach(function (el) {
-      var i = 0, frag = document.createDocumentFragment();
-      function wrap(node) {
-        var w = document.createElement("span"), inner = document.createElement("span");
-        w.className = "w"; inner.style.setProperty("--i", i++);
-        inner.appendChild(node); w.appendChild(inner); return w;
-      }
-      Array.prototype.slice.call(el.childNodes).forEach(function (n) {
-        if (n.nodeType === 3) {
-          n.textContent.split(/(\s+)/).forEach(function (part) {
-            if (!part) return;
-            frag.appendChild(/^\s+$/.test(part) ? document.createTextNode(" ") : wrap(document.createTextNode(part)));
-          });
-        } else { frag.appendChild(wrap(n.cloneNode(true))); }
-      });
-      el.innerHTML = ""; el.appendChild(frag);
-    });
-  }
-
-  function setupReveal() {
-    var groups = [
-      [".section-head", ""], [".software-intro", "from-left"], [".accordion details", ""], [".flow-col .flow-node", ""],
-      [".flow-hub", "zoom"], [".why-card", ""], [".why > div:first-child", "from-left"], [".process li", ""],
-      [".service", ""], [".audience", ""], [".cta-band", "zoom"], [".contact-grid > *", ""], [".feat", ""],
-      [".shot", ""], [".stat", ""], [".spec", ""], [".faq details", ""], [".usecase", ""], [".tabs", ""],
-      [".split-row > div:first-child", "from-left"], [".split-media", "from-right"], [".roadmap li", ""]
-    ];
-    var items = [];
-    groups.forEach(function (g) {
-      $$(g[0]).forEach(function (el) {
-        var index = Array.prototype.indexOf.call(el.parentNode.children, el);
-        el.classList.add("reveal");
-        if (g[1]) el.classList.add(g[1]);
-        el.style.setProperty("--d", Math.min(index, 5) * 80 + "ms");
-        items.push(el);
-      });
-    });
-    if (reduceMotion || !("IntersectionObserver" in window)) { items.forEach(function (el) { el.classList.add("in"); }); return; }
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
-    }, { threshold: 0.1, rootMargin: "0px 0px -40px 0px" });
-    items.forEach(function (el) { io.observe(el); });
-  }
-
-  function setupCounters() {
-    if (reduceMotion) return;
-    $$("[data-count]").forEach(function (el) {
-      var target = +el.dataset.count, start = null;
-      function step(ts) {
-        if (!start) start = ts;
-        var p = Math.min((ts - start) / 1400, 1);
-        el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
-        if (p < 1) requestAnimationFrame(step);
-      }
-      el.textContent = "0";
-      setTimeout(function () { requestAnimationFrame(step); }, 500);
-    });
-  }
-
+  /* ---------- Interface ---------- */
   function setupScroll() {
-    var header = $(".site-header"), ticking = false;
+    var header = $(".site-header");
     if (!header) return;
-    function update() {
-      var max = document.documentElement.scrollHeight - innerHeight;
-      header.style.setProperty("--progress", max > 0 ? scrollY / max : 0);
-      header.classList.toggle("scrolled", scrollY > 10);
-      ticking = false;
-    }
-    addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+    function update() { header.classList.toggle("scrolled", scrollY > 10); }
+    addEventListener("scroll", update, { passive: true });
     update();
-  }
-
-  // Accordéon des logiciels : un seul ouvert à la fois
-  function setupAccordion() {
-    $$(".accordion").forEach(function (acc) {
-      var items = $$("details", acc);
-      items.forEach(function (d) {
-        d.addEventListener("toggle", function () {
-          if (d.open) items.forEach(function (o) { if (o !== d) o.open = false; });
-        });
-      });
-    });
   }
 
   // Galerie : un clic agrandit la capture (Échap ou clic pour fermer)
@@ -242,10 +167,11 @@
       buttons.forEach(function (b, i) {
         b.addEventListener("click", function () { show(i); });
         b.addEventListener("keydown", function (e) {
-          if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
-            var next = (i + (e.key === "ArrowRight" ? 1 : -1) + buttons.length) % buttons.length;
-            buttons[next].focus(); show(next);
-          }
+          var pas = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+          if (!pas) return;
+          e.preventDefault();
+          var next = (i + pas + buttons.length) % buttons.length;
+          buttons[next].focus(); show(next);
         });
       });
       show(0);
@@ -255,10 +181,7 @@
   fillStatic();
   setLang(initialLang());
   setupAds();
-  setupReveal();
-  setupCounters();
   setupScroll();
-  setupAccordion();
   setupLightbox();
   setupTabs();
 })();

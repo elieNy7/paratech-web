@@ -2,8 +2,8 @@
  * ============================================================
  *  CONFIGURATION DU SITE PARATECH — le seul fichier à modifier
  * ============================================================
- *  Tous les logiciels sont gratuits. Le site est financé par la
- *  publicité (Google AdSense), réglée plus bas dans « ads ».
+ *  Project-On et Pgraphics sont gratuits. La publicité (Google
+ *  AdSense) est prévue mais éteinte : voir « ads » plus bas.
  */
 window.PARATECH_CONFIG = {
   contact: {
@@ -11,7 +11,7 @@ window.PARATECH_CONFIG = {
     whatsapp: "243812436993",
     email: "contact@paratechsarl.com",
     phoneDisplay: "+243 812 436 993",
-    address: "265 Av. Kabambare, Q. La Voix du Peuple, Lingwala — Kinshasa, RDC",
+    address: "265 Av. Kabambare, Q. La Voix du Peuple, Lingwala, Kinshasa, RDC",
     facebook: "",
     youtube: "",
     linkedin: ""
@@ -21,6 +21,12 @@ window.PARATECH_CONFIG = {
   downloads: {
     projecton: "https://github.com/elieNy7/paratech-web/releases/download/project-on-v3.1.2/ProjectOn_3.1.2_Setup.exe",
     pgraphics: "https://github.com/elieNy7/paratech-web/releases/download/pgraphics-v1.9.0/Pgraphics_1.9.0_Setup.exe"
+  },
+
+  // Version et poids affichés sur l'accueil, à changer avec le lien ci-dessus.
+  versions: {
+    projecton: { version: "3.1.2", mo: 267 },
+    pgraphics: { version: "1.9.0", mo: 270 }
   },
 
   /*

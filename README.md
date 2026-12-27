@@ -1,15 +1,17 @@
 # Site PARATECH
 
-Site vitrine statique (HTML/CSS/JS, sans installation) qui présente les logiciels PARATECH,
-tous gratuits : Project-On et Pgraphics,
-plus les services de l'entreprise. Français par défaut, anglais avec le bouton FR/EN.
-Le site est financé par la publicité (Google AdSense).
+Site vitrine statique (HTML/CSS/JS, sans installation) qui présente tous les produits PARATECH :
+Project-On et Pgraphics (gratuits, Windows), la formation MAESTRO (en préparation), Kintok
+(kintok.net et Android) et Meditation (Android), plus les services de l'entreprise.
+Français par défaut, anglais avec le bouton FR/EN.
+La publicité (Google AdSense) est prévue mais éteinte : ne pas écrire qu'elle finance le site
+tant qu'aucune annonce ne s'affiche.
 
 ## Pages
 
 | Page | Contenu |
 |---|---|
-| `index.html` | Accueil : logiciels, régie, pourquoi PARATECH, étapes, services, contact |
+| `index.html` | Accueil : le mur d'écrans des cinq produits, les deux logiciels, MAESTRO (avec le premier exercice à essayer), Kintok, Meditation, services, newsletter, contact |
 | `project-on.html` | Project-On : fonctions, captures, fiche technique, FAQ |
 | `pgraphics.html` | Pgraphics (version native 1.9.0) : fonctions, Régie, console audio, Édition, fiche technique, FAQ |
 | `confidentialite.html` | Politique de confidentialité (AdSense, et Pgraphics avec le compte Google : section `#pgraphics-google`) |
@@ -24,9 +26,11 @@ Sur les pages produit, l'anglais est écrit à côté du français dans l'attrib
 |---|---|
 | WhatsApp, e-mail, adresse, réseaux sociaux | `assets/js/config.js` → `contact` |
 | Liens de téléchargement (vide = « Bientôt disponible ») | `assets/js/config.js` → `downloads` |
+| Version et poids affichés sur l'accueil | `assets/js/config.js` → `versions` |
+| Exercice d'égaliseur de MAESTRO | `assets/js/eq.js` |
 | Publicité AdSense | `assets/js/config.js` → `ads`, et le fichier `ads.txt` |
 | Textes français | les fichiers `.html` |
-| Textes anglais de l'accueil | `assets/js/i18n.js` (même clé `data-i18n`) |
+| Textes anglais | l'attribut `data-en` à côté du français ; menu, services et pied de page : `assets/js/i18n.js` (même clé `data-i18n`) |
 
 ## Activer la publicité (après l'achat du domaine)
 
@@ -72,12 +76,21 @@ Chaque `git push` met le site à jour en une ou deux minutes.
   une adresse canonique `https://paratechsarl.com/…` et des données structurées
   (`<script type="application/ld+json">`) : entreprise sur l'accueil, logiciel sur les
   pages produit.
-- **À chaque nouvelle version** : changer aussi `softwareVersion` dans les données
+- **À chaque nouvelle version** : changer aussi `versions` dans `config.js`, `softwareVersion` dans les données
   structurées de `pgraphics.html` / `project-on.html`, et la date `lastmod` de la page
   dans `sitemap.xml`. Pour une nouvelle page : l'ajouter à `sitemap.xml`, avec sa
   balise `canonical`.
 - Sans choix du visiteur (bouton FR/EN ou `?lang=en`), le site s'affiche en français :
   c'est la version que Google indexe.
+
+## Quand MAESTRO ouvrira
+
+Dans `index.html`, section `#maestro` et écran `#ecran-maestro` : retirer « En préparation »,
+remplacer le bouton WhatsApp par le lien de la formation et ajouter le prix.
+
+## Police
+
+Archivo (licence OFL, `assets/fonts/`), servie par le site : aucun appel à Google Fonts.
 
 ## Icônes
 
