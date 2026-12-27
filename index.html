@@ -1,17 +1,17 @@
 <!doctype html>
-<html lang="fr" data-title-en="PARATECH — Free live production, projection & streaming software" data-description-en="Free Windows software built in Kinshasa for media, events, concerts, schools, businesses and churches: Pgraphics (video switching, broadcast graphics, sound & YouTube live) and Project-On (church projection). 100% offline, no key.">
+<html lang="fr" data-title-en="PARATECH Kinshasa: software, apps and websites in the DRC" data-description-en="PARATECH, in Kinshasa: Project-On and Pgraphics, free projection and live-production software, MAESTRO, a free live-sound course, and Kintok, classified ads for the DRC.">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Logiciels gratuits de régie vidéo, projection et direct | PARATECH</title>
-  <meta name="description" content="Logiciels Windows gratuits conçus à Kinshasa pour médias, événements, écoles, entreprises et églises : Pgraphics (régie vidéo, habillage, son, direct YouTube) et Project-On (projection). Hors ligne, sans clé.">
+  <title>PARATECH Kinshasa : logiciels, applications et sites web en RDC</title>
+  <meta name="description" content="PARATECH, à Kinshasa : Project-On et Pgraphics, logiciels gratuits de projection et de régie, MAESTRO, formation son gratuite, et Kintok, les annonces de la RDC.">
   <link rel="canonical" href="https://paratechsarl.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="PARATECH">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:url" content="https://paratechsarl.com/">
-  <meta property="og:title" content="PARATECH — Logiciels gratuits de régie vidéo, projection et direct">
-  <meta property="og:description" content="Project-On et Pgraphics : projection, régie vidéo, habillage graphique, console son et direct YouTube. Conçus à Kinshasa, 100 % gratuits et utilisables hors ligne.">
+  <meta property="og:title" content="PARATECH Kinshasa : logiciels, applications et sites web en RDC">
+  <meta property="og:description" content="PARATECH, à Kinshasa : Project-On et Pgraphics, logiciels gratuits de projection et de régie, MAESTRO, formation son gratuite, et Kintok, les annonces de la RDC.">
   <meta property="og:image" content="https://paratechsarl.com/assets/img/projecton/pc3-bible.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48.png">
@@ -38,7 +38,13 @@
           "addressCountry": "CD"
         },
         "areaServed": "Africa",
-        "knowsAbout": ["régie vidéo", "logiciel de projection", "habillage graphique pour la télévision", "production d'événements", "diffusion en direct", "habillage graphique", "console de son"]
+        "knowsAbout": ["régie vidéo", "logiciel de projection", "habillage graphique", "diffusion en direct", "sonorisation", "petites annonces en ligne", "applications Android", "création de sites web"],
+        "brand": [
+          { "@type": "Brand", "name": "Project-On", "url": "https://paratechsarl.com/project-on.html" },
+          { "@type": "Brand", "name": "Pgraphics", "url": "https://paratechsarl.com/pgraphics.html" },
+          { "@type": "Brand", "name": "Kintok", "url": "https://kintok.net/" },
+          { "@type": "Brand", "name": "MAESTRO" }
+        ]
       },
       {
         "@type": "WebSite",
@@ -51,178 +57,245 @@
     ]
   }
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800;6..12,900&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=20261028">
+  <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css?v=2026122723">
 </head>
 <body>
 
 <header class="site-header" id="top">
   <div class="container header-inner">
-    <a href="index.html" class="brand" aria-label="PARATECH — accueil"><img src="assets/img/paratech-logo.png" alt="PARATECH" width="120" height="66"></a>
-    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <a href="index.html" class="brand" aria-label="PARATECH, accueil"><img src="assets/img/paratech-logo.png" alt="PARATECH" width="120" height="69"></a>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <nav class="nav" aria-label="Navigation principale">
       <a href="index.html#logiciels" data-i18n="nav.software">Logiciels</a>
-      <a href="index.html#regie" data-i18n="nav.regie">Régie</a>
+      <a href="index.html#maestro">MAESTRO</a>
+      <a href="index.html#kintok">Kintok</a>
       <a href="index.html#services" data-i18n="nav.services">Services</a>
-      <a href="index.html#apropos" data-i18n="nav.about">À propos</a>
       <button class="lang-switch" type="button" aria-label="Changer de langue / Switch language"><span data-lang="fr">FR</span><span data-lang="en">EN</span></button>
-      <a href="index.html#contact" class="btn btn-ghost" data-i18n="nav.contact">Contactez-nous</a>
+      <a href="index.html#contact" class="btn btn-primary" data-i18n="nav.contact">Nous contacter</a>
     </nav>
   </div>
-  <span class="scroll-progress" aria-hidden="true"></span>
 </header>
 
 <main>
 
-  <!-- HÉROS -->
+  <!-- HÉROS : le mur d'écrans, un écran par produit -->
   <section class="hero">
-    <svg class="curves" viewBox="0 0 500 500" aria-hidden="true"><path d="M-40 300C60 140 220 80 420 120"/><path d="M-40 340C80 170 250 110 440 150"/><path d="M-40 380C100 200 280 140 460 180"/><path d="M-40 420C120 230 310 170 480 210"/></svg>
-    <div class="container hero-grid">
-      <div class="hero-copy">
-        <p class="eyebrow pill" data-i18n="hero.eyebrow">Éditeur de logiciels · Kinshasa</p>
-        <h1 class="split" data-i18n="hero.title">Des logiciels de régie pro, <span class="accent">100 % gratuits</span>.</h1>
-        <p class="lead" data-i18n="hero.lead">Projection, régie vidéo, habillage graphique, console son et diffusion en direct. Conçus à Kinshasa pour les médias, événements, écoles, entreprises et églises : ils tournent hors ligne et résistent aux coupures de courant.</p>
-        <div class="hero-actions">
-          <a href="#logiciels" class="btn btn-primary" data-i18n="hero.cta1">Télécharger nos logiciels</a>
-          <a href="#services" class="btn btn-ghost" data-i18n="hero.cta2">Découvrir nos services</a>
+    <div class="container">
+      <div class="hero-top">
+        <h1 data-en="Congolese software to project, broadcast, learn and sell">Des logiciels congolais pour projeter, diffuser, apprendre et vendre</h1>
+        <div>
+          <p class="lead" data-en="From Kinshasa, PARATECH designs Windows software, apps and websites made for power cuts, modest computers and small data plans.">Depuis Kinshasa, PARATECH conçoit des logiciels Windows, des applications et des sites pensés pour les coupures de courant, les ordinateurs modestes et les petits forfaits.</p>
+          <div class="actions">
+            <a href="#logiciels" class="btn btn-primary" data-en="Download the free software">Télécharger les logiciels gratuits</a>
+            <a href="#services" class="btn btn-line" data-en="Have a website built">Faire créer un site</a>
+          </div>
         </div>
-        <ul class="hero-facts">
-          <li><strong data-count="2">2</strong> <span data-i18n="hero.f1">logiciels complets</span></li>
-          <li><strong>0 $</strong> <span data-i18n="hero.f2">à vie, sans clé ni filigrane</span></li>
-          <li><strong><span data-count="100">100</span> %</strong> <span data-i18n="hero.f3">utilisables hors ligne</span></li>
-        </ul>
       </div>
-      <div class="hero-visual" aria-hidden="true">
-        <div class="stack">
-          <img class="stack-back" src="assets/img/pgraphics/pg-regie-170.jpg" alt="" width="1920" height="1009">
-          <img class="stack-front" src="assets/img/projecton/pc3-bible.jpg" alt="" width="1600" height="960">
-          <span class="chip chip-free"><b>0 $</b> <span data-i18n="hero.chip1">gratuit, pour toujours</span></span>
-          <span class="chip chip-offline"><span class="dot live"></span> <span data-i18n="hero.chip2">Prêt même sans Internet</span></span>
+
+      <div class="mur tabs">
+        <div class="mur-sources" role="tablist" aria-label="Les produits PARATECH">
+          <button class="source" type="button" role="tab" id="source-projecton" aria-controls="ecran-projecton" aria-selected="true"><img src="assets/img/projecton-icon.svg" alt="" width="44" height="44"><span><b>Project-On</b><small data-en="Project">Projeter</small></span></button>
+          <button class="source" type="button" role="tab" id="source-pgraphics" aria-controls="ecran-pgraphics" aria-selected="false"><img src="assets/img/pgraphics-icon.svg" alt="" width="44" height="44"><span><b>Pgraphics</b><small data-en="Broadcast">Diffuser</small></span></button>
+          <button class="source" type="button" role="tab" id="source-maestro" aria-controls="ecran-maestro" aria-selected="false"><img src="assets/img/maestro-icon.svg" alt="" width="44" height="44"><span><b>MAESTRO</b><small data-en="Learn">Apprendre</small></span></button>
+          <button class="source" type="button" role="tab" id="source-kintok" aria-controls="ecran-kintok" aria-selected="false"><img src="assets/img/kintok-icon.svg" alt="" width="44" height="44"><span><b>Kintok</b><small data-en="Sell">Vendre</small></span></button>
+        </div>
+        <div class="mur-prog">
+          <article class="ecran" role="tabpanel" id="ecran-projecton" aria-labelledby="source-projecton">
+            <div class="ecran-image"><img src="assets/img/accueil/project-on.webp" alt="Project-On : un verset de Jean 3 préparé dans l'aperçu et le suivant à l'écran" width="1280" height="768" fetchpriority="high"><span class="temoin" data-en="On air">À l'antenne</span></div>
+            <div class="ecran-bas">
+              <div><h2>Project-On</h2><p data-en="Bible, hymns and sermons on the church screen, in the livestream and on the switcher.">La Bible, les cantiques et les prédications sur l'écran de l'église, dans le direct et sur le mélangeur.</p></div>
+              <div class="actions"><a class="btn btn-primary" href="project-on.html" data-en="See Project-On">Voir Project-On</a></div>
+            </div>
+          </article>
+          <article class="ecran" role="tabpanel" id="ecran-pgraphics" aria-labelledby="source-pgraphics">
+            <div class="ecran-image"><img src="assets/img/accueil/pgraphics.webp" alt="Pgraphics : la Régie avec la préparation, le programme et la console audio" loading="lazy" width="1280" height="673"><span class="temoin" data-en="On air">À l'antenne</span></div>
+            <div class="ecran-bas">
+              <div><h2>Pgraphics</h2><p data-en="Cameras, graphics, sound and livestream from a single Windows computer.">Caméras, habillage, son et diffusion en direct depuis un seul ordinateur Windows.</p></div>
+              <div class="actions"><a class="btn btn-primary" href="pgraphics.html" data-en="See Pgraphics">Voir Pgraphics</a></div>
+            </div>
+          </article>
+          <article class="ecran" role="tabpanel" id="ecran-maestro" aria-labelledby="source-maestro">
+            <div class="ecran-image ecran-maestro">
+              <strong data-en="Hear what you adjust, before you adjust it for real">Entendez ce que vous réglez, avant de le régler en vrai</strong>
+              <svg viewBox="0 0 1000 240" aria-hidden="true"><path fill="url(#spectre)" opacity=".32" d="M0 120.0 L491.7 120.0 L500 119.9 L508.3 119.9 L516.7 119.8 L525 119.7 L533.3 119.4 L541.7 119.1 L550 118.7 L558.3 118.1 L566.7 117.2 L575 116.0 L583.3 114.4 L591.7 112.4 L600 110.0 L608.3 107.0 L616.7 103.6 L625 99.6 L633.3 95.3 L641.7 90.8 L650 86.3 L658.3 81.9 L666.7 77.9 L675 74.5 L683.3 72.0 L691.7 70.4 L700 70.0 L708.3 70.7 L716.7 72.5 L725 75.3 L733.3 78.8 L741.7 82.9 L750 87.4 L758.3 92.0 L766.7 96.4 L775 100.6 L783.3 104.5 L791.7 107.8 L800 110.6 L808.3 113.0 L816.7 114.9 L825 116.3 L833.3 117.4 L841.7 118.2 L850 118.8 L858.3 119.2 L866.7 119.5 L875 119.7 L883.3 119.8 L891.7 119.9 L900 119.9 L908.3 120.0 L1000 120.0 L1000 120 L0 120 Z"/><path fill="none" stroke="#16193A" stroke-width="5" d="M0 120.0 L491.7 120.0 L500 119.9 L508.3 119.9 L516.7 119.8 L525 119.7 L533.3 119.4 L541.7 119.1 L550 118.7 L558.3 118.1 L566.7 117.2 L575 116.0 L583.3 114.4 L591.7 112.4 L600 110.0 L608.3 107.0 L616.7 103.6 L625 99.6 L633.3 95.3 L641.7 90.8 L650 86.3 L658.3 81.9 L666.7 77.9 L675 74.5 L683.3 72.0 L691.7 70.4 L700 70.0 L708.3 70.7 L716.7 72.5 L725 75.3 L733.3 78.8 L741.7 82.9 L750 87.4 L758.3 92.0 L766.7 96.4 L775 100.6 L783.3 104.5 L791.7 107.8 L800 110.6 L808.3 113.0 L816.7 114.9 L825 116.3 L833.3 117.4 L841.7 118.2 L850 118.8 L858.3 119.2 L866.7 119.5 L875 119.7 L883.3 119.8 L891.7 119.9 L900 119.9 L908.3 120.0 L1000 120.0"/></svg>
+              <span class="temoin" data-en="On air">À l'antenne</span>
+            </div>
+            <div class="ecran-bas">
+              <div><h2>MAESTRO</h2><p data-en="The free online live-sound course for churches and concerts, in preparation.">La formation gratuite en sonorisation, en ligne, pour l'église et le concert. En préparation.</p></div>
+              <div class="actions"><a class="btn btn-primary" href="#maestro" data-en="Try the first exercise">Essayer le premier exercice</a></div>
+            </div>
+          </article>
+          <article class="ecran" role="tabpanel" id="ecran-kintok" aria-labelledby="source-kintok">
+            <div class="ecran-image"><img src="assets/img/kintok/kintok.webp" alt="Kintok : achetez et vendez près de chez vous" loading="lazy" width="1200" height="630"><span class="temoin" data-en="On air">À l'antenne</span></div>
+            <div class="ecran-bas">
+              <div><h2>Kintok</h2><p data-en="Classified ads across the DRC, on the web and on Android.">Les petites annonces de toute la RDC, sur le web et sur Android.</p></div>
+              <div class="actions"><a class="btn btn-primary" href="https://kintok.net/" target="_blank" rel="noopener" data-en="Open kintok.net">Ouvrir kintok.net</a></div>
+            </div>
+          </article>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- COMPATIBLE AVEC -->
-  <div class="logo-strip">
-    <div class="container">
-      <p data-i18n="strip.title">Compatible avec</p>
-      <ul>
-        <li>YouTube</li><li>Facebook Live</li><li>RTMP · SRT</li><li>NDI</li><li>HDMI</li><li data-en="Virtual camera">Caméra virtuelle</li><li>4K</li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- LOGICIELS -->
+  <!-- LOGICIELS WINDOWS -->
   <section class="section" id="logiciels">
-    <div class="container software">
-      <div class="software-intro">
-        <p class="eyebrow" data-i18n="cat.eyebrow">Nos logiciels</p>
-        <h2 data-i18n="cat.title">Tout pour vos événements et vos directs</h2>
-        <p class="section-sub" data-i18n="cat.sub">Chaque outil est livré complet dès l'installation : aucune limite de durée, aucune clé à acheter et aucun filigrane à l'écran.</p>
-        <div class="orbit" aria-hidden="true">
-          <img src="assets/img/projecton-icon.svg" alt="">
-          <img src="assets/img/pgraphics-icon.svg" alt="">
-          <span>0 $<small data-i18n="cat.orbit">pour tous</small></span>
-        </div>
+    <div class="container">
+      <div class="section-head">
+        <h2 data-en="Two free programs for your control room">Deux logiciels gratuits pour votre régie</h2>
+        <p class="section-sub" data-en="Complete from the day you install them: no trial period, no key to buy, no watermark on screen.">Complets dès l'installation : pas de période d'essai, pas de clé à acheter, pas de filigrane à l'écran.</p>
       </div>
 
-      <div class="accordion">
-        <details open>
-          <summary><img src="assets/img/projecton-icon.svg" alt=""><span class="acc-title"><b>Project-On</b><small data-i18n="p.po.kicker">Projection de culte et d'assemblées</small></span></summary>
-          <div class="acc-body">
-            <div>
-              <p data-i18n="p.po.desc">Projetez la Bible, les cantiques, les prédications et vos exposés sur l'écran de la salle, dans votre direct et sur le mélangeur simultanément. Un clic prépare le passage, F2 l'envoie à l'écran.</p>
-              <div class="acc-actions">
-                <a class="btn btn-primary" data-dl="projecton" href="#" data-i18n="common.download">Télécharger</a>
-                <a class="link-arrow" href="project-on.html" data-i18n="common.discover">Découvrir</a>
-              </div>
-            </div>
-            <img src="assets/img/projecton/pc3-bible.jpg" alt="Project-On : Bible, aperçu et direct" loading="lazy" width="1600" height="960">
+      <article class="logiciel">
+        <a href="project-on.html" aria-label="Project-On"><img src="assets/img/accueil/project-on-direct.webp" alt="Project-On : le verset suivant dans l'aperçu, Jean 3:16 au direct et le bouton Envoyer au direct" loading="lazy" width="988" height="596"></a>
+        <div>
+          <h3><img src="assets/img/projecton-icon.svg" alt="" width="48" height="48">Project-On</h3>
+          <p data-en="Projection for services and assemblies. One click prepares the passage, F2 sends it to the screen.">La projection pour les cultes et les assemblées. Un clic prépare le passage, F2 l'envoie à l'écran.</p>
+          <ul class="points">
+            <li data-en="7 Bibles included and 15 more to download">7 Bibles incluses et 15 autres à télécharger</li>
+            <li data-en="Hall screen, web, HDMI and NDI at the same time">Écran de la salle, web, HDMI et NDI en même temps</li>
+            <li data-en="Subtitles for the livestream, in the style you choose">Sous-titres pour le direct, dans le style de votre choix</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-primary" data-dl="projecton" href="https://github.com/elieNy7/paratech-web/releases" data-i18n="common.downloadFree">Télécharger gratuitement</a>
+            <a class="more" href="project-on.html" data-en="All its features">Toutes ses fonctions</a>
           </div>
-        </details>
-        <details>
-          <summary><img src="assets/img/pgraphics-icon.svg" alt=""><span class="acc-title"><b>Pgraphics</b><small data-i18n="p.pg.kicker">Studio de régie et de direct pour tout événement</small></span></summary>
-          <div class="acc-body">
-            <div>
-              <p data-i18n="p.pg.desc">Mélangeur vidéo, habillage graphique animé, console audio professionnelle et diffusion YouTube réunis dans un seul logiciel Windows. Préparez en aperçu, envoyez à l'antenne, enregistrez et streamez en même temps.</p>
-              <div class="acc-actions">
-                <a class="btn btn-primary" data-dl="pgraphics" href="#" data-i18n="common.download">Télécharger</a>
-                <a class="link-arrow" href="pgraphics.html" data-i18n="common.discover">Découvrir</a>
-              </div>
-            </div>
-            <img src="assets/img/pgraphics/pg-regie-170.jpg" alt="Pgraphics : la Régie, des modèles en verre dépoli à l'antenne, la préparation, le programme et la console" loading="lazy" width="1920" height="1009">
+          <p class="poids" data-dl-info="projecton">Windows 10 / 11</p>
+        </div>
+      </article>
+
+      <article class="logiciel">
+        <a href="pgraphics.html" aria-label="Pgraphics"><img src="assets/img/accueil/pgraphics-antenne.webp" alt="Une image diffusée avec Pgraphics : un plateau de concert, le titre de la soirée et le nom de l'artiste" loading="lazy" width="1280" height="720"></a>
+        <div>
+          <h3><img src="assets/img/pgraphics-icon.svg" alt="" width="48" height="48">Pgraphics</h3>
+          <p data-en="A video switcher, animated graphics, an audio console and livestreaming in one program.">Le mélangeur vidéo, l'habillage animé, la console audio et le direct dans un seul logiciel.</p>
+          <ul class="points">
+            <li data-en="Name straps, titles, scores and scenes ready to edit">Bandeaux de nom, titres, scores et scènes prêts à modifier</li>
+            <li data-en="Livestream and recording at the same time">Direct et enregistrement en même temps</li>
+            <li data-en="Audio presets for voice, choir and instruments">Préréglages audio pour la voix, le chœur et les instruments</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-primary" data-dl="pgraphics" href="https://github.com/elieNy7/paratech-web/releases" data-i18n="common.downloadFree">Télécharger gratuitement</a>
+            <a class="more" href="pgraphics.html" data-en="All its features">Toutes ses fonctions</a>
           </div>
-        </details>
+          <p class="poids" data-dl-info="pgraphics">Windows 10 / 11</p>
+        </div>
+      </article>
+
+      <div class="chaine" id="regie">
+        <div>
+          <h3 data-en="They work together">Ils travaillent ensemble</h3>
+          <p data-en="Project-On sends its text to Pgraphics, which adds the cameras, graphics and sound.">Project-On envoie ses textes à Pgraphics, qui ajoute les caméras, l'habillage et le son.</p>
+        </div>
+        <ol>
+          <li><b>Project-On</b><span data-en="Verses, hymns, sermons">Versets, cantiques, prédications</span></li>
+          <li><b>Pgraphics</b><span data-en="Cameras, graphics, sound">Caméras, habillage, son</span></li>
+          <li><b data-en="Your audience">Votre public</b><span data-en="In the room, live and on replay">Dans la salle, en direct et en rediffusion</span></li>
+        </ol>
       </div>
+
+      <dl class="terrain">
+        <div><dt data-en="No connection needed">Sans connexion</dt><dd data-en="Preparation, projection and recording all work offline.">La préparation, la projection et l'enregistrement marchent hors ligne.</dd></div>
+        <div><dt data-en="After a power cut">Après une coupure</dt><dd data-en="The program comes back where it stopped.">Le logiciel reprend là où il s'était arrêté.</dd></div>
+        <div><dt data-en="On your computer">Sur votre ordinateur</dt><dd data-en="They run on modest PCs, with Windows 10 or 11.">Ils tournent sur des PC modestes, avec Windows 10 ou 11.</dd></div>
+        <div><dt data-en="In your language">Dans votre langue</dt><dd data-en="French or English, with help on WhatsApp.">En français ou en anglais, avec de l'aide sur WhatsApp.</dd></div>
+      </dl>
     </div>
   </section>
 
   <div class="ad-slot" data-ad="home1"></div>
 
-  <!-- RÉGIE -->
-  <section class="section section-soft" id="regie">
+  <!-- MAESTRO -->
+  <section class="section maestro" id="maestro">
     <div class="container">
-      <div class="section-head">
-        <p class="eyebrow" data-i18n="eco.eyebrow">Une régie unifiée</p>
-        <h2 data-i18n="eco.title">Deux logiciels, un seul direct</h2>
-        <p class="section-sub" data-i18n="eco.sub">Project-On envoie directement ses textes vers Pgraphics, qui y superpose vos caméras, l'habillage graphique et le mixage audio, puis diffuse le tout vers l'écran de la salle et en ligne.</p>
+      <div class="maestro-tete">
+        <h2><img src="assets/img/maestro-icon.svg" alt="" width="56" height="56"><span data-en="MAESTRO, the free live-sound course">MAESTRO, la formation gratuite en sonorisation</span></h2>
+        <p class="lead" data-en="An online course to learn how to run the sound of a service or a concert, from the first cable to the live mix.">Un cours en ligne pour apprendre à sonoriser un culte ou un concert, du premier câble au mix en direct.</p>
       </div>
-      <div class="flow">
-        <div class="flow-col">
-          <a href="project-on.html" class="flow-node"><img src="assets/img/projecton-icon.svg" alt="" width="40" height="40"><span><b>Project-On</b><small data-i18n="eco.n1">Bible, cantiques, prédications</small></span></a>
-          <a href="pgraphics.html" class="flow-node"><img src="assets/img/pgraphics-icon.svg" alt="" width="40" height="40"><span><b>Pgraphics</b><small data-i18n="eco.n2">Caméras, habillage, son, direct</small></span></a>
+
+      <div class="maestro-corps">
+        <div class="eq" data-eq data-bande="4">
+          <div class="eq-zone">
+            <svg class="eq-trace" viewBox="0 0 1000 240" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="spectre" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="0">
+                  <stop offset="0.146" stop-color="#B3261E"/><stop offset="0.379" stop-color="#E8811A"/><stop offset="0.566" stop-color="#2F9E6B"/><stop offset="0.748" stop-color="#2C6BD6"/><stop offset="0.913" stop-color="#6A3FC8"/>
+                </linearGradient>
+              </defs>
+              <g class="eq-grille"><line x1="233" y1="0" x2="233" y2="240"/><line x1="566.3" y1="0" x2="566.3" y2="240"/><line x1="899.7" y1="0" x2="899.7" y2="240"/><line x1="0" y1="70" x2="1000" y2="70"/><line x1="0" y1="170" x2="1000" y2="170"/></g>
+              <line class="eq-zero" x1="0" y1="120" x2="1000" y2="120"/>
+              <path class="eq-aplat" fill="url(#spectre)" d="M0 120.0 L491.7 120.0 L500 119.9 L508.3 119.9 L516.7 119.8 L525 119.7 L533.3 119.4 L541.7 119.1 L550 118.7 L558.3 118.1 L566.7 117.2 L575 116.0 L583.3 114.4 L591.7 112.4 L600 110.0 L608.3 107.0 L616.7 103.6 L625 99.6 L633.3 95.3 L641.7 90.8 L650 86.3 L658.3 81.9 L666.7 77.9 L675 74.5 L683.3 72.0 L691.7 70.4 L700 70.0 L708.3 70.7 L716.7 72.5 L725 75.3 L733.3 78.8 L741.7 82.9 L750 87.4 L758.3 92.0 L766.7 96.4 L775 100.6 L783.3 104.5 L791.7 107.8 L800 110.6 L808.3 113.0 L816.7 114.9 L825 116.3 L833.3 117.4 L841.7 118.2 L850 118.8 L858.3 119.2 L866.7 119.5 L875 119.7 L883.3 119.8 L891.7 119.9 L900 119.9 L908.3 120.0 L1000 120.0 L1000 120 L0 120 Z"/>
+              <path class="eq-courbe" d="M0 120.0 L491.7 120.0 L500 119.9 L508.3 119.9 L516.7 119.8 L525 119.7 L533.3 119.4 L541.7 119.1 L550 118.7 L558.3 118.1 L566.7 117.2 L575 116.0 L583.3 114.4 L591.7 112.4 L600 110.0 L608.3 107.0 L616.7 103.6 L625 99.6 L633.3 95.3 L641.7 90.8 L650 86.3 L658.3 81.9 L666.7 77.9 L675 74.5 L683.3 72.0 L691.7 70.4 L700 70.0 L708.3 70.7 L716.7 72.5 L725 75.3 L733.3 78.8 L741.7 82.9 L750 87.4 L758.3 92.0 L766.7 96.4 L775 100.6 L783.3 104.5 L791.7 107.8 L800 110.6 L808.3 113.0 L816.7 114.9 L825 116.3 L833.3 117.4 L841.7 118.2 L850 118.8 L858.3 119.2 L866.7 119.5 L875 119.7 L883.3 119.8 L891.7 119.9 L900 119.9 L908.3 120.0 L1000 120.0"/>
+            </svg>
+            <p class="eq-db eq-db-haut" aria-hidden="true">+12 dB</p>
+            <p class="eq-db eq-db-bas" aria-hidden="true">−12 dB</p>
+            <div class="eq-poignee" tabindex="0" role="slider" aria-label="Point d'égalisation" aria-valuemin="-12" aria-valuemax="12" aria-valuenow="6" aria-valuetext="+6,0 dB à 2,5 kHz, haut-médium"></div>
+          </div>
+          <div class="eq-axe" aria-hidden="true"><span style="left:0">20 Hz</span><span style="left:23.3%">100</span><span style="left:56.6%">1 k</span><span style="left:80%">5 k</span><span style="left:100%">20 kHz</span></div>
         </div>
-        <div class="flow-link" aria-hidden="true"><i></i></div>
-        <div class="flow-hub"><span class="hub-ring" aria-hidden="true"></span><b data-i18n="eco.hub">Votre régie</b><small>Pgraphics · HDMI · NDI</small></div>
-        <div class="flow-link" aria-hidden="true"><i></i></div>
-        <div class="flow-col">
-          <div class="flow-node out"><span class="out-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m17 2-5 5-5-5" /> <rect width="20" height="15" x="2" y="7" rx="2" /></svg></span><span><b data-i18n="eco.o1">Écran de la salle</b><small data-i18n="eco.o1d">Projecteur, TV, mur LED</small></span></div>
-          <div class="flow-node out"><span class="out-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4.9 16.1C1 12.2 1 5.8 4.9 1.9" /> <path d="M7.8 4.7a6.14 6.14 0 0 0-.8 7.5" /> <circle cx="12" cy="9" r="2" /> <path d="M16.2 4.8c2 2 2.26 5.11.8 7.47" /> <path d="M19.1 1.9a9.96 9.96 0 0 1 0 14.1" /> <path d="M9.5 18h5" /> <path d="m8 22 4-11 4 11" /></svg></span><span><b data-i18n="eco.o2">Direct en ligne</b><small>YouTube · Facebook · TikTok</small></span></div>
-          <div class="flow-node out"><span class="out-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="3.5" fill="currentColor" /></svg></span><span><b data-i18n="eco.o3">Enregistrement</b><small data-i18n="eco.o3d">Montage, rediffusion</small></span></div>
+        <div class="eq-lecture">
+          <p class="eq-consigne" data-en="Drag the point along the curve: this is the first exercise of the course.">Glissez le point sur la courbe : c'est le premier exercice du cours.</p>
+          <p class="eq-nom"><i aria-hidden="true"></i><span data-eq-nom>Haut-médium</span></p>
+          <p class="eq-valeurs"><span data-eq-freq>2,5 kHz</span> <span data-eq-gain>+6,0 dB</span></p>
+          <p class="eq-effet" data-eq-effet aria-live="polite">Les consonnes ressortent et l'on comprend mieux les paroles. Trop, et le son devient agressif.</p>
+          <button type="button" class="btn btn-line" data-eq-ecoute aria-pressed="false" hidden>Écouter le réglage</button>
+        </div>
+      </div>
+
+      <div class="maestro-bas">
+        <div>
+          <h3 data-en="The eight modules">Les huit modules</h3>
+          <ol class="modules">
+            <li><span data-en="Sound, signal and the sound-system chain">Le son, le signal et la chaîne de sonorisation</span></li>
+            <li><span data-en="Cabling, connectors and gain staging">Câblage, connectique et gain staging</span></li>
+            <li><span data-en="The mixing console">La console de mixage</span></li>
+            <li><span data-en="The equaliser">L'égaliseur</span></li>
+            <li><span data-en="Compressor and gate">Compresseur et gate</span></li>
+            <li><span data-en="Reverb and delay">Reverb et delay</span></li>
+            <li><span data-en="Microphones, monitors and feedback">Micros, retours et larsen</span></li>
+            <li><span data-en="Mixing a service or a live concert">Mixer un culte ou un concert live</span></li>
+          </ol>
+        </div>
+        <div>
+          <h3 data-en="In preparation">En préparation</h3>
+          <p data-en="The course is not open yet. It will be entirely free, with:">La formation n'est pas encore ouverte. Elle sera entièrement gratuite, avec :</p>
+          <ul class="points">
+            <li data-en="six simulators: console, equaliser, compressor, gate, reverb and delay">six simulateurs : console, égaliseur, compresseur, gate, réverbération et delay</li>
+            <li data-en="a quiz at the end of each module">un quiz à la fin de chaque module</li>
+            <li data-en="a final exam and a certificate that can be checked online">un examen final et un certificat vérifiable en ligne</li>
+          </ul>
+          <div class="actions"><a class="btn btn-ink" data-notify="maestro" href="https://wa.me/243812436993" target="_blank" rel="noopener" data-en="Tell me on WhatsApp when it opens">Me prévenir sur WhatsApp à l'ouverture</a></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- POURQUOI -->
-  <section class="section">
-    <div class="container why">
+  <!-- KINTOK -->
+  <section class="section kintok" id="kintok">
+    <div class="container kintok-grille">
       <div>
-        <p class="eyebrow" data-i18n="why.eyebrow">Pourquoi PARATECH</p>
-        <h2 data-i18n="why.title">Pensés pour les réalités africaines</h2>
-        <p class="lead" data-i18n="why.lead">Connexion instable, coupures de courant, PC modestes ou équipes bénévoles pressées : nos logiciels sont bâtis pour tenir la route sur le terrain.</p>
-        <ul class="checks">
-          <li data-i18n="why.c1">Tout fonctionne hors ligne, de la préparation jusqu'à la fin de l'événement.</li>
-          <li data-i18n="why.c2">Après une coupure de courant, le logiciel reprend exactement là où il s'est arrêté.</li>
-          <li data-i18n="why.c3">Optimisés pour tourner avec fluidité sur les ordinateurs que vous avez déjà.</li>
-          <li data-i18n="why.c4">Interface en français et en anglais, avec support direct sur WhatsApp.</li>
+        <h2><img src="assets/img/kintok-icon.svg" alt="" width="56" height="56"><span data-en="Kintok, classified ads for the DRC">Kintok, les petites annonces de la RDC</span></h2>
+        <p class="lead" data-en="Buy and sell near you. You talk to the seller directly, by WhatsApp, phone or in-app message.">Achetez et vendez près de chez vous. Vous parlez directement au vendeur, par WhatsApp, par appel ou par la messagerie.</p>
+        <ul class="points">
+          <li data-en="Posting an ad is free, with no commission">Publier une annonce est gratuit, sans commission</li>
+          <li data-en="Prices in francs or in dollars">Prix en francs ou en dollars</li>
+          <li data-en="Search by city, from Kinshasa to Mahagi">Recherche par ville, de Kinshasa à Mahagi</li>
         </ul>
+        <div class="actions">
+          <a class="btn btn-ink" href="https://kintok.net/" target="_blank" rel="noopener" data-en="Open kintok.net">Ouvrir kintok.net</a>
+          <a class="btn btn-line" href="https://play.google.com/store/apps/details?id=cd.kintok.app" target="_blank" rel="noopener" data-en="Install on Android">Installer sur Android</a>
+        </div>
       </div>
-      <div class="why-cards">
-        <div class="why-card"><b>0 $</b><span data-i18n="why.s1">à payer : logiciels complets, sans limite ni abonnement</span></div>
-        <div class="why-card"><b>4</b><span data-i18n="why.s2">sorties simultanées : écran salle, web, HDMI et NDI</span></div>
-        <div class="why-card"><b>22</b><span data-i18n="why.s3">Bibles dans Project-On : 7 incluses et 15 à télécharger</span></div>
-        <div class="why-card"><b>14</b><span data-i18n="why.s4">préréglages audio pour voix, chœur et instruments dans Pgraphics</span></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- COMMENT ÇA MARCHE -->
-  <section class="section section-sky">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow" data-i18n="how.eyebrow">Comment ça marche</p>
-        <h2 data-i18n="how.title">Prêt pour votre prochain direct en 4 étapes</h2>
-      </div>
-      <ol class="process">
-        <li><b data-i18n="how.t1">Téléchargez</b><span data-i18n="how.d1">L'installateur Windows officiel, gratuitement, directement depuis ce site.</span></li>
-        <li><b data-i18n="how.t2">Installez</b><span data-i18n="how.d2">En quelques clics, sans créer de compte ni saisir de clé d'activation.</span></li>
-        <li><b data-i18n="how.t3">Préparez</b><span data-i18n="how.d3">Vos bandeaux, titres, scènes et textes à l'avance en toute tranquillité.</span></li>
-        <li><b data-i18n="how.t4">Diffusez</b><span data-i18n="how.d4">Sur l'écran de la salle et en direct, même avec une connexion limitée.</span></li>
-      </ol>
+      <ul class="rayons" aria-label="Quelques rayons de Kintok">
+        <li><a href="https://kintok.net/search?category=electronique" target="_blank" rel="noopener"><img src="assets/img/kintok/electronique.webp" alt="" loading="lazy" width="256" height="256"><span data-en="Phones">Téléphones</span></a></li>
+        <li><a href="https://kintok.net/search?category=mode" target="_blank" rel="noopener"><img src="assets/img/kintok/mode.webp" alt="" loading="lazy" width="256" height="256"><span data-en="Fashion">Mode</span></a></li>
+        <li><a href="https://kintok.net/search?category=maison" target="_blank" rel="noopener"><img src="assets/img/kintok/maison.webp" alt="" loading="lazy" width="256" height="256"><span data-en="Home">Maison</span></a></li>
+        <li><a href="https://kintok.net/search?category=vehicules" target="_blank" rel="noopener"><img src="assets/img/kintok/vehicules.webp" alt="" loading="lazy" width="256" height="256"><span data-en="Vehicles">Véhicules</span></a></li>
+        <li><a href="https://kintok.net/search?category=immobilier" target="_blank" rel="noopener"><img src="assets/img/kintok/immobilier.webp" alt="" loading="lazy" width="256" height="256"><span data-en="Property">Immobilier</span></a></li>
+        <li><a href="https://kintok.net/search?category=beaute" target="_blank" rel="noopener"><img src="assets/img/kintok/beaute.webp" alt="" loading="lazy" width="256" height="256"><span data-en="Beauty">Beauté</span></a></li>
+        <li><a href="https://kintok.net/search?category=alimentation" target="_blank" rel="noopener"><img src="assets/img/kintok/alimentation.webp" alt="" loading="lazy" width="256" height="256"><span data-en="Food">Alimentation</span></a></li>
+        <li><a href="https://kintok.net/search?category=services" target="_blank" rel="noopener"><img src="assets/img/kintok/services.webp" alt="" loading="lazy" width="256" height="256"><span>Services</span></a></li>
+      </ul>
     </div>
   </section>
 
@@ -230,107 +303,47 @@
   <section class="section" id="services">
     <div class="container">
       <div class="section-head">
-        <p class="eyebrow" data-i18n="svc.eyebrow">Services PARATECH</p>
-        <h2 data-i18n="svc.title">Nous digitalisons aussi votre activité</h2>
-        <p class="section-sub" data-i18n="svc.sub">Entreprises, médias, écoles et églises à Kinshasa et ailleurs : des formules clés en main, avec des tarifs transparents.</p>
+        <h2 data-en="A website, a shop or a management tool for your business">Un site, une boutique ou un outil de gestion pour votre activité</h2>
+        <p class="section-sub" data-en="For businesses, schools, media and churches, in Kinshasa and elsewhere. The price is agreed before we start.">Pour les entreprises, les écoles, les médias et les églises, à Kinshasa et ailleurs. Le prix est convenu avant de commencer.</p>
       </div>
-      <div class="service-grid">
-        <div class="service">
-          <div class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /> <path d="M2 12h20" /></svg></div>
-          <h3 data-i18n="svc.s1">Pack Présence</h3>
-          <p data-i18n="svc.s1d">Site vitrine professionnel, nom de domaine, page Facebook optimisée et fiche WhatsApp Business prête à recevoir vos clients.</p>
-          <p class="svc-price"><span data-i18n="common.from">Dès</span> 300 $</p>
-        </div>
-        <div class="service">
-          <div class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="21" r="1" /> <circle cx="19" cy="21" r="1" /> <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" /></svg></div>
-          <h3 data-i18n="svc.s2">Pack Vente</h3>
-          <p data-i18n="svc.s2d">Boutique en ligne ou catalogue produits avec panier, suivi des commandes et paiement intégré par Mobile Money.</p>
-          <p class="svc-price"><span data-i18n="common.from">Dès</span> 700 $</p>
-        </div>
-        <div class="service">
-          <div class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16" /> <path d="M18 17V9" /> <path d="M13 17V5" /> <path d="M8 17v-3" /></svg></div>
-          <h3 data-i18n="svc.s3">Pack Gestion</h3>
-          <p data-i18n="svc.s3d">Logiciel de gestion de stock et de caisse fonctionnant hors ligne, installé sur vos postes avec formation incluse.</p>
-          <p class="svc-price"><span data-i18n="common.from">Dès</span> 500 $</p>
-        </div>
-        <div class="service">
-          <div class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" /></svg></div>
-          <h3 data-i18n="svc.s4">Maintenance</h3>
-          <p data-i18n="svc.s4d">Support réactif, mises à jour de sécurité et sauvegardes automatiques par abonnement mensuel sans surprise.</p>
-          <p class="svc-price"><span data-i18n="common.from">Dès</span> 20 $<small data-i18n="common.month">/mois</small></p>
-        </div>
-        <div class="service">
-          <div class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /> <path d="M22 10v6" /> <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></svg></div>
-          <h3 data-i18n="svc.s5">Formation</h3>
-          <p data-i18n="svc.s5d">Ateliers pratiques pour vos équipes : régie vidéo, streaming en direct, bureautique et outils d'intelligence artificielle.</p>
-          <p class="svc-price" data-i18n="svc.s5p">Sur devis</p>
-        </div>
-      </div>
-      <div class="center"><a class="btn btn-ghost" data-quote href="#" data-i18n="svc.cta">Demander un devis sur WhatsApp</a></div>
-    </div>
-  </section>
-
-  <!-- POUR QUI -->
-  <section class="section section-soft">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow" data-i18n="aud.eyebrow">Pour qui</p>
-        <h2 data-i18n="aud.title">Du petit groupe à la grande salle</h2>
-      </div>
-      <div class="audiences">
-        <div class="audience"><div class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 9h4" /> <path d="M12 7v5" /> <path d="M14 21v-3a2 2 0 0 0-4 0v3" /> <path d="m18 9 3.52 2.147a1 1 0 0 1 .48.854V19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-6.999a1 1 0 0 1 .48-.854L6 9" /> <path d="M6 21V7a1 1 0 0 1 .376-.782l5-3.999a1 1 0 0 1 1.249.001l5 4A1 1 0 0 1 18 7v14" /></svg></div><b data-i18n="aud.t1">Églises et communautés</b><span data-i18n="aud.d1">Versets, cantiques, nom de l'orateur et diffusion en direct du culte sur un seul poste.</span></div>
-        <div class="audience"><div class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m17 2-5 5-5-5" /> <rect width="20" height="15" x="2" y="7" rx="2" /></svg></div><b data-i18n="aud.t2">Médias, TV et sport</b><span data-i18n="aud.d2">Journaux, plateaux d'invités, scores en direct, chronomètre et bandeaux défilants à l'antenne.</span></div>
-        <div class="audience"><div class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /> <path d="M22 10v6" /> <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></svg></div><b data-i18n="aud.t3">Entreprises, écoles et conférences</b><span data-i18n="aud.d3">Identité visuelle, intervenants, programme et réseaux sociaux sur grand écran et en streaming.</span></div>
-        <div class="audience"><div class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5.8 11.3 2 22l10.7-3.79" /> <path d="M4 3h.01" /> <path d="M22 8h.01" /> <path d="M15 2h.01" /> <path d="M22 20h.01" /> <path d="m22 2-2.24.75a2.9 2.9 0 0 0-1.96 3.12c.1.86-.57 1.63-1.45 1.63h-.38c-.86 0-1.6.6-1.76 1.44L14 10" /> <path d="m22 13-.82-.33c-.86-.34-1.82.2-1.98 1.11c-.11.7-.72 1.22-1.43 1.22H17" /> <path d="m11 2 .33.82c.34.86-.2 1.82-1.11 1.98C9.52 4.9 9 5.52 9 6.23V7" /> <path d="M11 13c1.93 1.93 2.83 4.17 2 5-.83.83-3.07-.07-5-2-1.93-1.93-2.83-4.17-2-5 .83-.83 3.07.07 5 2Z" /></svg></div><b data-i18n="aud.t4">Concerts et événements</b><span data-i18n="aud.d4">Concerts, mariages, festivals et cérémonies avec un habillage visuel soigné.</span></div>
-      </div>
+      <ul class="services">
+        <li><h3 data-i18n="svc.s1">Pack Présence</h3><p data-i18n="svc.s1d">Un site vitrine avec votre nom de domaine, une page Facebook et une fiche WhatsApp Business prêtes à recevoir vos clients.</p><p class="prix"><span data-i18n="common.from">Dès</span> 300 $</p></li>
+        <li><h3 data-i18n="svc.s2">Pack Vente</h3><p data-i18n="svc.s2d">Une boutique en ligne ou un catalogue avec panier, suivi des commandes et paiement par Mobile Money.</p><p class="prix"><span data-i18n="common.from">Dès</span> 700 $</p></li>
+        <li><h3 data-i18n="svc.s3">Pack Gestion</h3><p data-i18n="svc.s3d">Un logiciel de stock et de caisse qui marche hors ligne, installé sur vos postes, formation comprise.</p><p class="prix"><span data-i18n="common.from">Dès</span> 500 $</p></li>
+        <li><h3 data-i18n="svc.s4">Maintenance</h3><p data-i18n="svc.s4d">Assistance, mises à jour de sécurité et sauvegardes automatiques, par abonnement.</p><p class="prix"><span data-i18n="common.from">Dès</span> 20 $<small data-i18n="common.month">/mois</small></p></li>
+        <li><h3 data-i18n="svc.s5">Formation sur place</h3><p data-i18n="svc.s5d">Des ateliers pour vos équipes : régie vidéo, diffusion en direct, bureautique et outils d'intelligence artificielle.</p><p class="prix" data-i18n="svc.s5p">Sur devis</p></li>
+        <li><h3 data-i18n="svc.s6">PARATECH Média</h3><p data-i18n="svc.s6d">La captation et la diffusion en direct de vos cultes, cérémonies et conférences, réalisées avec Pgraphics.</p><p class="prix" data-i18n="svc.s6p">En préparation</p></li>
+      </ul>
+      <div class="actions"><a class="btn btn-primary" data-quote href="https://wa.me/243812436993" target="_blank" rel="noopener" data-i18n="svc.cta">Demander un devis sur WhatsApp</a></div>
     </div>
   </section>
 
   <div class="ad-slot" data-ad="home2"></div>
 
-  <!-- BANDEAU VERT -->
-  <section class="section">
-    <div class="container">
-      <div class="cta-band">
-        <div>
-          <h2 data-i18n="cta.title">Gratuits. Pour de vrai.</h2>
-          <p data-i18n="cta.sub">Pas d'essai limité, pas de clé d'activation et aucun filigrane. La publicité présente sur ce site permet de garder tous nos logiciels gratuits pour chacun.</p>
-        </div>
-        <div class="hero-actions">
-          <a class="btn btn-accent" href="#logiciels" data-i18n="hero.cta1">Télécharger nos logiciels</a>
-          <a class="btn btn-ghost-light" data-contact="whatsapp" href="#" target="_blank" rel="noopener"><svg class="wa-logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> WhatsApp</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- NEWSLETTER (formulaire Brevo) -->
-  <section class="section section-sky" id="newsletter">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow" data-i18n="news.eyebrow">Newsletter</p>
+  <section class="section section-soft" id="newsletter">
+    <div class="container nouvelles">
+      <div>
         <h2 data-i18n="news.title">Recevez les nouvelles de PARATECH</h2>
-        <p class="lead" data-i18n="news.sub">Conseils, nouveautés et offres pour diffuser vos cultes, cérémonies et événements en direct. Pas de spam, désinscription en un clic.</p>
+        <p class="section-sub" data-i18n="news.sub">Les nouvelles versions, des conseils pour vos directs et l'ouverture de MAESTRO. Vous vous désinscrivez en un clic.</p>
       </div>
       <iframe class="newsletter-frame" title="Inscription à la newsletter PARATECH" width="540" height="360" src="https://5f74684f.sibforms.com/v2/serve/MUIFAO7E1-8hEneeV7Xxhm7n8ieAqRLiHpj-0usK5eNj4XGmqrCBhyjIpnlPz8-vFXgRkENanvGCWMPoc1TUjRf48183NcWJPDYl8kcjVQj9mah0nT68BLqvJL7H4TBaxFRtw659Wgr-9iqY006kxA3kyPYP2dg588KgwR90ErGxIISdFcjem_7yyVoymtQ2I6dtyouNjL0DZpOk7A==" frameborder="0" scrolling="auto" loading="lazy" allowfullscreen style="display:block;margin-left:auto;margin-right:auto;max-width:100%;border:0;"></iframe>
     </div>
   </section>
 
   <!-- À PROPOS / CONTACT -->
-  <section class="section section-soft" id="apropos">
+  <section class="section" id="apropos">
     <div class="container contact-grid" id="contact">
       <div>
-        <p class="eyebrow" data-i18n="about.eyebrow">À propos</p>
-        <h2 data-i18n="about.title">PARATECH · Paradoxe Technologie</h2>
-        <p class="lead" data-i18n="about.lead">Entreprise congolaise basée à Kinshasa, animée par une conviction simple : offrir à chaque média, chaque organisateur et chaque communauté en Afrique une régie fiable, moderne et gratuite — même sans connexion stable ni courant continu.</p>
-        <p class="legal-line"><span data-legal="company"></span> · RCCM <span data-legal="rccm"></span></p>
+        <h2 data-i18n="about.title">PARATECH, c'est Paradoxe Technologie</h2>
+        <p class="lead" data-i18n="about.lead">Une entreprise congolaise basée à Kinshasa. Nous créons des outils fiables et modernes pour les églises, les médias, les écoles et les commerces, même là où la connexion et le courant manquent.</p>
+        <p class="legal-line"><span data-legal="company">STE PARADOXE TECHNOLOGIE SARL</span>, RCCM <span data-legal="rccm">KNG/RCCM/24-A-03192</span></p>
       </div>
-      <div class="contact-card">
-        <h3 data-i18n="contact.title">Parlons de votre projet</h3>
-        <a class="contact-row" data-contact="whatsapp" href="#" target="_blank" rel="noopener"><span class="ci ci-wa" aria-hidden="true"></span><span><b>WhatsApp</b><small data-contact-text="phoneDisplay"></small></span></a>
-        <a class="contact-row" data-contact="email" href="#"><span class="ci ci-mail" aria-hidden="true"></span><span><b>E-mail</b><small data-contact-text="email"></small></span></a>
-        <div class="contact-row"><span class="ci ci-pin" aria-hidden="true"></span><span><b data-i18n="contact.address">Adresse</b><small data-contact-text="address"></small></span></div>
-      </div>
+      <dl class="contacts">
+        <div><dt>WhatsApp</dt><dd><a data-contact="whatsapp" href="https://wa.me/243812436993" target="_blank" rel="noopener"><span data-contact-text="phoneDisplay">+243 812 436 993</span></a></dd></div>
+        <div><dt data-en="E-mail">E-mail</dt><dd><a data-contact="email" href="mailto:contact@paratechsarl.com"><span data-contact-text="email">contact@paratechsarl.com</span></a></dd></div>
+        <div><dt data-i18n="contact.address">Adresse</dt><dd data-contact-text="address">265 Av. Kabambare, Q. La Voix du Peuple, Lingwala, Kinshasa, RDC</dd></div>
+      </dl>
     </div>
   </section>
 </main>
@@ -338,31 +351,31 @@
 <footer class="site-footer">
   <div class="container footer-grid">
     <div class="footer-brand">
-      <img src="assets/img/paratech-logo.png" alt="PARATECH" width="90" height="50">
-      <p data-i18n="footer.about">Éditeur de logiciels à Kinshasa. Des logiciels de régie gratuits pour les médias, les événements, les entreprises et les églises.</p>
+      <img src="assets/img/paratech-logo.png" alt="PARATECH" width="90" height="52">
+      <p data-i18n="footer.about">Logiciels, applications et sites conçus à Kinshasa.</p>
       <div class="socials" data-social></div>
     </div>
     <div>
-      <h4 data-i18n="footer.software">Logiciels</h4>
-      <ul><li><a href="project-on.html">Project-On</a></li><li><a href="pgraphics.html">Pgraphics</a></li></ul>
+      <h4 data-i18n="footer.products">Produits</h4>
+      <ul><li><a href="project-on.html">Project-On</a></li><li><a href="pgraphics.html">Pgraphics</a></li><li><a href="index.html#maestro">MAESTRO</a></li><li><a href="https://kintok.net/" target="_blank" rel="noopener">Kintok</a></li></ul>
     </div>
     <div>
-      <h4 data-i18n="footer.menu">Menu</h4>
-      <ul><li><a href="index.html#regie" data-i18n="nav.regie">Régie</a></li><li><a href="index.html#services" data-i18n="nav.services">Services</a></li><li><a href="index.html#apropos" data-i18n="nav.about">À propos</a></li><li><a href="confidentialite.html" data-i18n="footer.privacy">Confidentialité</a></li><li><a href="conditions.html" data-i18n="footer.terms">Conditions d'utilisation</a></li></ul>
+      <h4>PARATECH</h4>
+      <ul><li><a href="index.html#services" data-i18n="nav.services">Services</a></li><li><a href="index.html#apropos" data-i18n="nav.about">À propos</a></li><li><a href="index.html#newsletter" data-i18n="footer.news">Newsletter</a></li><li><a href="confidentialite.html" data-i18n="footer.privacy">Confidentialité</a></li><li><a href="conditions.html" data-i18n="footer.terms">Conditions d'utilisation</a></li></ul>
     </div>
     <div>
       <h4 data-i18n="footer.contact">Contact</h4>
-      <ul><li><a class="footer-wa" data-contact="whatsapp" href="#" target="_blank" rel="noopener"><svg class="wa-logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span data-contact-text="phoneDisplay"></span></a></li><li><a data-contact="email" href="#"><span data-contact-text="email"></span></a></li><li><span data-contact-text="address"></span></li></ul>
+      <ul><li><a class="footer-wa" data-contact="whatsapp" href="https://wa.me/243812436993" target="_blank" rel="noopener"><svg class="wa-logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span data-contact-text="phoneDisplay">+243 812 436 993</span></a></li><li><a data-contact="email" href="mailto:contact@paratechsarl.com"><span data-contact-text="email">contact@paratechsarl.com</span></a></li><li><span data-contact-text="address">265 Av. Kabambare, Q. La Voix du Peuple, Lingwala, Kinshasa, RDC</span></li></ul>
     </div>
   </div>
   <div class="container footer-bottom">
-    <p>© <span data-year></span> <span data-legal="company"></span>. <span data-i18n="footer.rights">Tous droits réservés.</span></p>
-    <p data-i18n="footer.ads">Nos logiciels sont gratuits grâce à la publicité sur ce site.</p>
+    <p>© <span data-year>2026</span> <span data-legal="company">STE PARADOXE TECHNOLOGIE SARL</span>. <span data-i18n="footer.rights">Tous droits réservés.</span></p>
   </div>
 </footer>
 
-<script src="assets/js/config.js?v=2026121920"></script>
-<script src="assets/js/i18n.js?v=20261028"></script>
-<script src="assets/js/main.js?v=20261116"></script>
+<script src="assets/js/config.js?v=2026122723"></script>
+<script src="assets/js/i18n.js?v=2026122723"></script>
+<script src="assets/js/main.js?v=2026122723"></script>
+<script src="assets/js/eq.js?v=2026122723"></script>
 </body>
 </html>
