@@ -20,13 +20,13 @@ window.PARATECH_CONFIG = {
   // Liens de téléchargement. Un lien vide ("") affiche « Bientôt ».
   downloads: {
     projecton: "https://github.com/elieNy7/paratech-web/releases/download/project-on-v3.1.2/ProjectOn_3.1.2_Setup.exe",
-    pgraphics: "https://github.com/elieNy7/paratech-web/releases/download/pgraphics-v1.9.0/Pgraphics_1.9.0_Setup.exe"
+    pgraphics: "https://github.com/elieNy7/paratech-web/releases/download/pgraphics-v1.12.0/Pgraphics_1.12.0_Setup.exe"
   },
 
   // Version et poids affichés sur l'accueil, à changer avec le lien ci-dessus.
   versions: {
     projecton: { version: "3.1.2", mo: 267 },
-    pgraphics: { version: "1.9.0", mo: 270 }
+    pgraphics: { version: "1.12.0", mo: 295 }
   },
 
   /*
