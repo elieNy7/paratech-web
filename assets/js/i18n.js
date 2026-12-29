@@ -25,7 +25,7 @@ window.PARATECH_I18N = {
     "svc.s6p": "In preparation",
     "svc.cta": "Request a quote on WhatsApp",
     "news.title": "Get the news from PARATECH",
-    "news.sub": "New versions, tips for your livestreams and the opening of MAESTRO. Unsubscribe in one click.",
+    "news.sub": "New versions, tips for your livestreams and what is new in MAESTRO. Unsubscribe in one click.",
     "about.title": "PARATECH stands for Paradoxe Technologie",
     "about.lead": "A Congolese company based in Kinshasa. We make reliable, modern tools for churches, media, schools and shops, even where the connection and the power are missing.",
     "contact.address": "Address",
@@ -48,7 +48,6 @@ window.PARATECH_I18N = {
     fr: {
       soonDownload: "Bientôt disponible",
       msgNotify: "Bonjour PARATECH, je souhaite être prévenu de la sortie de ce logiciel.",
-      msgMaestro: "Bonjour PARATECH, prévenez-moi quand la formation MAESTRO ouvrira.",
       dlInfo: "Version {v}, {mo} Mo, pour Windows 10 et 11",
       msgQuote: "Bonjour PARATECH, je souhaite un devis pour vos services.",
       adLabel: "Publicité",
@@ -57,7 +56,6 @@ window.PARATECH_I18N = {
     en: {
       soonDownload: "Available soon",
       msgNotify: "Hello PARATECH, please notify me when this software is released.",
-      msgMaestro: "Hello PARATECH, please tell me when the MAESTRO course opens.",
       dlInfo: "Version {v}, {mo} MB, for Windows 10 and 11",
       msgQuote: "Hello PARATECH, I would like a quote for your services.",
       adLabel: "Advertisement",

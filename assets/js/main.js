@@ -61,7 +61,7 @@
       if (info) el.textContent = t("dlInfo").replace("{v}", info.version).replace("{mo}", info.mo);
     });
     $$("[data-notify]").forEach(function (el) {
-      el.href = waLink(t(el.dataset.notify === "maestro" ? "msgMaestro" : "msgNotify")); el.target = "_blank"; el.rel = "noopener";
+      el.href = waLink(t("msgNotify")); el.target = "_blank"; el.rel = "noopener";
     });
     $$("[data-quote]").forEach(function (el) {
       el.href = waLink(t("msgQuote")); el.target = "_blank"; el.rel = "noopener";
