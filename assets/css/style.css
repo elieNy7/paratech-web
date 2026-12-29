@@ -230,6 +230,7 @@ html[lang="fr"] .lang-switch [data-lang="fr"], html[lang="en"] .lang-switch [dat
 .eq-nom i { width: 14px; height: 14px; border-radius: 50%; background: var(--bande); }
 .eq-effet { min-height: 4.8em; }
 .maestro .btn-line { color: #16193A; }
+.maestro-compte { margin: 16px 0 0; }
 .maestro-bas { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 36px 44px; margin-top: 48px; }
 .modules { margin: 0; padding: 0; list-style: none; counter-reset: m; columns: 2; column-gap: 36px; }
 .modules li { counter-increment: m; display: flex; gap: 14px; break-inside: avoid; padding: 11px 0; border-top: 1px solid rgba(22, 25, 58, .18); color: #16193A; font-weight: 600; line-height: 1.35; }

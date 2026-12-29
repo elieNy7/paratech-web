@@ -1,7 +1,7 @@
 # Site PARATECH
 
 Site vitrine statique (HTML/CSS/JS, sans installation) qui présente tous les produits PARATECH :
-Project-On et Pgraphics (gratuits, Windows), la formation MAESTRO (gratuite, en préparation) et
+Project-On et Pgraphics (gratuits, Windows), la formation MAESTRO (gratuite, en ligne) et
 Kintok (kintok.net et Android), plus les services de l'entreprise.
 Français par défaut, anglais avec le bouton FR/EN.
 La publicité (Google AdSense) est prévue mais éteinte : ne pas écrire qu'elle finance le site
@@ -83,10 +83,11 @@ Chaque `git push` met le site à jour en une ou deux minutes.
 - Sans choix du visiteur (bouton FR/EN ou `?lang=en`), le site s'affiche en français :
   c'est la version que Google indexe.
 
-## Quand MAESTRO ouvrira
+## MAESTRO
 
-Dans `index.html`, section `#maestro` et écran `#ecran-maestro` : retirer « En préparation »,
-et remplacer le bouton WhatsApp par le lien de la formation. Elle est gratuite.
+La formation est en ligne sur https://maestro-paratech.onrender.com (dépôt `elieNy7/maestro`). Son adresse et
+ses chiffres (modules, simulateurs) sont écrits dans `index.html` : écran `#ecran-maestro`,
+section `#maestro` et données structurées. À changer là si le cours change.
 
 ## Police
 
